@@ -1,0 +1,14 @@
+com\newgen\kb\cli\KbCli.class
+com\newgen\kb\service\SecretRedactor.class
+com\newgen\kb\service\ExcelIngestionService.class
+com\newgen\kb\service\IndexService$1.class
+com\newgen\kb\config\KbProperties.class
+com\newgen\kb\model\SearchMatch.class
+com\newgen\kb\tool\NewgenKbTools.class
+com\newgen\kb\NewgenKnowledgeBaseApplication.class
+com\newgen\kb\model\KbRecord.class
+com\newgen\kb\service\IndexService$2.class
+com\newgen\kb\config\KbConfiguration.class
+com\newgen\kb\model\SearchResponse.class
+com\newgen\kb\service\IndexService.class
+com\newgen\kb\service\SearchService.class

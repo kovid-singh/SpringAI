@@ -1,0 +1,32 @@
+spring:
+  main:
+    banner-mode: off
+    web-application-type: none
+  ai:
+    mcp:
+      server:
+        name: newgen-kb
+        version: 1.0.0
+        type: SYNC
+        annotation-scanner:
+          enabled: true
+        stdio: true
+        instructions: >
+          First, determine if the query is Newgen KB related. If yes,
+          search only local Newgen knowledge-base records and cite file,
+          worksheet, and row for every useful answer. Prefer Closed, Done,
+          Resolved, Fixed, or Completed records. If no strong match is found
+          in KB, say: "No reliable historical match was found." Then provide
+          a general solution using the agent's knowledge. If the query is not
+          KB related, directly provide general search and knowledge from agent
+          capabilities. Never reveal secrets, passwords, tokens, JWTs,
+          connection strings, or redacted values.
+        capabilities:
+          tool: true
+          resource: false
+          prompt: false
+          completion: false
+newgen:
+  kb:
+    knowledge-dir: ${NEWGEN_KB_KNOWLEDGE_DIR:D:/2026Workspace/SampleCopilotAgent/Newgen_KnowledgeBase_Java_mcp_tools_fixed/knowledge}
+    index-dir: ${NEWGEN_KB_INDEX_DIR:D:/2026Workspace/SampleCopilotAgent/Newgen_KnowledgeBase_Java_mcp_tools_fixed/data/index}

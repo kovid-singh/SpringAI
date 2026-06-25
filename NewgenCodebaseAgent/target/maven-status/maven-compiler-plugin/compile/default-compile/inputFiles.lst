@@ -1,0 +1,12 @@
+D:\2026Workspace\SampleCopilotAgent\Newgen_KnowledgeBase_Java_mcp_tools_fixed\src\main\java\com\newgen\kb\cli\KbCli.java
+D:\2026Workspace\SampleCopilotAgent\Newgen_KnowledgeBase_Java_mcp_tools_fixed\src\main\java\com\newgen\kb\config\KbConfiguration.java
+D:\2026Workspace\SampleCopilotAgent\Newgen_KnowledgeBase_Java_mcp_tools_fixed\src\main\java\com\newgen\kb\config\KbProperties.java
+D:\2026Workspace\SampleCopilotAgent\Newgen_KnowledgeBase_Java_mcp_tools_fixed\src\main\java\com\newgen\kb\model\KbRecord.java
+D:\2026Workspace\SampleCopilotAgent\Newgen_KnowledgeBase_Java_mcp_tools_fixed\src\main\java\com\newgen\kb\model\SearchMatch.java
+D:\2026Workspace\SampleCopilotAgent\Newgen_KnowledgeBase_Java_mcp_tools_fixed\src\main\java\com\newgen\kb\model\SearchResponse.java
+D:\2026Workspace\SampleCopilotAgent\Newgen_KnowledgeBase_Java_mcp_tools_fixed\src\main\java\com\newgen\kb\NewgenKnowledgeBaseApplication.java
+D:\2026Workspace\SampleCopilotAgent\Newgen_KnowledgeBase_Java_mcp_tools_fixed\src\main\java\com\newgen\kb\service\ExcelIngestionService.java
+D:\2026Workspace\SampleCopilotAgent\Newgen_KnowledgeBase_Java_mcp_tools_fixed\src\main\java\com\newgen\kb\service\IndexService.java
+D:\2026Workspace\SampleCopilotAgent\Newgen_KnowledgeBase_Java_mcp_tools_fixed\src\main\java\com\newgen\kb\service\SearchService.java
+D:\2026Workspace\SampleCopilotAgent\Newgen_KnowledgeBase_Java_mcp_tools_fixed\src\main\java\com\newgen\kb\service\SecretRedactor.java
+D:\2026Workspace\SampleCopilotAgent\Newgen_KnowledgeBase_Java_mcp_tools_fixed\src\main\java\com\newgen\kb\tool\NewgenKbTools.java

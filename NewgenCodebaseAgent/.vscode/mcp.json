@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "newgen-kb": {
+      "type": "stdio",
+      "command": "C:/Program Files/Java/jdk-21.0.10/bin/java.exe",
+      "args": [
+        "-jar",
+        "D:/2026Workspace/SampleCopilotAgent/Newgen_KnowledgeBase_Java_mcp_tools_fixed/target/newgen-knowledge-base-0.0.1-SNAPSHOT.jar"
+      ],
+      "env": {
+        "NEWGEN_KB_KNOWLEDGE_DIR": "D:/2026Workspace/SampleCopilotAgent/Newgen_KnowledgeBase_Java_mcp_tools_fixed/knowledge",
+        "NEWGEN_KB_INDEX_DIR": "D:/2026Workspace/SampleCopilotAgent/Newgen_KnowledgeBase_Java_mcp_tools_fixed/data/index"
+      }
+    }
+  }
+}
